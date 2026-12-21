@@ -1,0 +1,165 @@
+[
+  {
+    "id": 1,
+    "name": "Bước đi đầu tiên",
+    "width": 4,
+    "height": 4,
+    "tiles": [
+      ["FLOOR", "COLLECTIBLE", "FLOOR", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "GOAL"],
+      ["WALL", "FLOOR", "FLOOR", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 0 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+    "optimalSteps": 6
+  },
+  {
+    "id": 2,
+    "name": "Rẽ đúng hướng",
+    "width": 4,
+    "height": 4,
+    "tiles": [
+      ["FLOOR", "COLLECTIBLE", "FLOOR", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "COLLECTIBLE"],
+      ["FLOOR", "FLOOR", "FLOOR", "GOAL"]
+    ],
+    "start": { "position": { "x": 0, "y": 0 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+    "optimalSteps": 7
+  },
+  {
+    "id": 3,
+    "name": "Đường quanh co",
+    "width": 5,
+    "height": 5,
+    "tiles": [
+      ["FLOOR", "FLOOR", "COLLECTIBLE", "FLOOR", "WALL"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "FLOOR", "WALL"],
+      ["WALL", "FLOOR", "FLOOR", "FLOOR", "FLOOR"],
+      ["FLOOR", "GOAL", "WALL", "FLOOR", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 0 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT"],
+    "optimalSteps": 12
+  },
+  {
+    "id": 4,
+    "name": "Nhảy qua hố",
+    "width": 5,
+    "height": 5,
+    "tiles": [
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "FLOOR", "PIT", "COLLECTIBLE", "GOAL"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 2 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+    "optimalSteps": 3
+  },
+  {
+    "id": 5,
+    "name": "Hai cú nhảy",
+    "width": 6,
+    "height": 5,
+    "tiles": [
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "COLLECTIBLE", "PIT", "FLOOR", "PIT", "GOAL"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "FLOOR", "WALL", "FLOOR"]
+    ],
+    "start": { "position": { "x": 0, "y": 2 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+    "optimalSteps": 3
+  },
+  {
+    "id": 6,
+    "name": "Băng qua dòng bùn",
+    "width": 6,
+    "height": 5,
+    "tiles": [
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "FLOOR", "PIT", "COLLECTIBLE", "FLOOR", "WALL"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "GOAL", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 2 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "JUMP"],
+    "optimalSteps": 6
+  },
+  {
+    "id": 7,
+    "name": "Thùng và công tắc",
+    "width": 6,
+    "height": 4,
+    "tiles": [
+      ["SWITCH", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "CRATE", "PIT", "FLOOR", "GATE", "GOAL"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 1 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "INTERACT"],
+    "optimalSteps": 9
+  },
+  {
+    "id": 8,
+    "name": "Pin sau cánh cổng",
+    "width": 6,
+    "height": 4,
+    "tiles": [
+      ["SWITCH", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "CRATE", "PIT", "COLLECTIBLE", "GATE", "GOAL"],
+      ["WALL", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"]
+    ],
+    "start": { "position": { "x": 0, "y": 1 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "INTERACT"],
+    "optimalSteps": 9
+  },
+  {
+    "id": 9,
+    "name": "Đường vòng qua cổng",
+    "width": 7,
+    "height": 6,
+    "tiles": [
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "CRATE", "PIT", "FLOOR", "GATE", "FLOOR", "WALL"],
+      ["SWITCH", "WALL", "FLOOR", "WALL", "FLOOR", "FLOOR", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "GOAL", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"]
+    ],
+    "start": { "position": { "x": 0, "y": 1 }, "direction": "E" },
+    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "INTERACT"],
+    "optimalSteps": 14
+  },
+  {
+    "id": 10,
+    "name": "Thử thách cuối",
+    "width": 7,
+    "height": 5,
+    "tiles": [
+      ["FLOOR", "FLOOR", "CRATE", "PIT", "COLLECTIBLE", "WALL", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "SWITCH", "PIT", "COLLECTIBLE"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "WALL", "WALL", "GATE"],
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL", "GOAL"]
+    ],
+    "start": { "position": { "x": 0, "y": 0 }, "direction": "E" },
+    "allowedCommands": [
+      "FORWARD",
+      "TURN_LEFT",
+      "TURN_RIGHT",
+      "JUMP",
+      "INTERACT"
+    ],
+    "optimalSteps": 14
+  }
+]
