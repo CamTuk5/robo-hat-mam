@@ -112,16 +112,22 @@
     "id": 8,
     "name": "Pin sau cánh cổng",
     "width": 6,
-    "height": 4,
+    "height": 5,
     "tiles": [
-      ["SWITCH", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"],
-      ["FLOOR", "CRATE", "PIT", "COLLECTIBLE", "GATE", "GOAL"],
-      ["WALL", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
-      ["FLOOR", "FLOOR", "WALL", "FLOOR", "WALL", "FLOOR"]
+      ["FLOOR", "WALL", "FLOOR", "WALL", "FLOOR", "WALL"],
+      ["FLOOR", "CRATE", "PIT", "FLOOR", "GATE", "GOAL"],
+      ["FLOOR", "WALL", "WALL", "FLOOR", "WALL", "FLOOR"],
+      ["FLOOR", "FLOOR", "SWITCH", "COLLECTIBLE", "WALL", "FLOOR"],
+      ["WALL", "FLOOR", "WALL", "FLOOR", "FLOOR", "WALL"]
     ],
     "start": { "position": { "x": 0, "y": 1 }, "direction": "E" },
-    "allowedCommands": ["FORWARD", "TURN_LEFT", "TURN_RIGHT", "INTERACT"],
-    "optimalSteps": 9
+    "allowedCommands": [
+      "FORWARD",
+      "TURN_LEFT",
+      "TURN_RIGHT",
+      "INTERACT"
+    ],
+    "optimalSteps": 15
   },
   {
     "id": 9,
